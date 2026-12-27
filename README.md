@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-grey.png" alt="Nhạc Nhẽo for Android and Windows: a music client that feels handmade. Three phones showing synced lyrics, the player and a two-cover crossfade." />
+<img src="assets/banner-grey.png" alt="Nhạc Nhẽo: a music client that feels handmade. Three phones showing synced lyrics, the player and a two-cover crossfade." />
 
 # Nhạc Nhẽo
 
@@ -11,11 +11,12 @@ No ads. Music keeps playing with the screen off. Lyrics that light up word by wo
 
 <a href="https://github.com/baotrq/simpmusic-bao-showcase/releases/latest/download/SimpMusic-arm64-v8a.apk"><img src="assets/download-android.svg" width="340" alt="Download for Android, about 30 MB" /></a>
 <a href="https://nhacnheo.pages.dev/download/windows-setup"><img src="assets/download-windows.svg" width="340" alt="Download for Windows, about 145 MB" /></a>
-<a href="https://nhacnheo.pages.dev/download/mac-arm"><img src="assets/download-mac-apple-silicon.svg" width="340" alt="Download for Apple Silicon Mac (M1 or later), about 230 MB" /></a>
-<a href="https://nhacnheo.pages.dev/download/mac-intel"><img src="assets/download-mac-intel.svg" width="340" alt="Download for Intel Mac, about 260 MB" /></a>
+<a href="https://nhacnheo.pages.dev/download/mac-arm"><img src="assets/download-mac-apple-silicon.svg" width="340" alt="Download for Apple Silicon Mac (M1 or later), about 265 MB" /></a>
+<a href="https://nhacnheo.pages.dev/download/mac-intel"><img src="assets/download-mac-intel.svg" width="340" alt="Download for Intel Mac, about 275 MB" /></a>
+<a href="#iphone-and-ipad"><img src="assets/download-iphone.svg" width="340" alt="Get it on iPhone or iPad, iOS 16 or later: how to sign and install it" /></a>
 
-**Android, Windows and Mac. There is no iPhone, iPad or Linux version.**<br />
-<sub>Dành cho Android, Windows và Mac. Không có bản cho iPhone, iPad hoặc Linux.</sub><br />
+**Android, Windows, Mac, iPhone and iPad. There is no Linux version.**<br />
+<sub>Dành cho Android, Windows, Mac, iPhone và iPad. Không có bản cho Linux.</sub><br />
 <sub>Which Mac? Apple menu → About This Mac: <b>Chip: Apple M…</b> is Apple Silicon, <b>Processor: Intel</b> is Intel.</sub>
 
 <br />
@@ -24,7 +25,7 @@ No ads. Music keeps playing with the screen off. Lyrics that light up word by wo
 [![Releases](https://img.shields.io/badge/All_releases-2B2B2E?style=for-the-badge&logo=github)](https://github.com/baotrq/simpmusic-bao-showcase/releases)
 [![Based on SimpMusic](https://img.shields.io/badge/Based_on-SimpMusic-2B2B2E?style=for-the-badge)](https://github.com/maxrave-dev/SimpMusic)
 
-![Platform](https://img.shields.io/badge/Android_8%2B_·_Windows_·_macOS_15%2B-2B2B2E?style=flat-square&logo=android&logoColor=white)
+![Platform](https://img.shields.io/badge/Android_8%2B_·_Windows_·_macOS_15%2B_·_iOS_16%2B-2B2B2E?style=flat-square&logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/English%20·%20Tiếng%20Việt-2B2B2E?style=flat-square)
 ![License](https://img.shields.io/badge/GPL--3.0-2B2B2E?style=flat-square)
 
@@ -64,7 +65,7 @@ No ads. Music keeps playing with the screen off. Lyrics that light up word by wo
 ## 📲 Install
 
 > [!IMPORTANT]
-> **Android, Windows and Mac only.** This won't install on an iPhone, iPad or Linux. / **Chỉ dành cho Android, Windows và Mac**, không cài được trên iPhone, iPad hoặc Linux.
+> **On an iPhone or iPad you sign the app yourself**, with a computer, so it takes a few more steps than the others. There is no Linux version. / **Trên iPhone và iPad, bạn phải tự ký ứng dụng** bằng máy tính nên cần thêm vài bước. Không có bản cho Linux.
 
 ### Android
 
@@ -175,6 +176,36 @@ Cần macOS 15 Sequoia trở lên.
 3. Mở SimpMusic trong Applications. Nếu máy hỏi có mở ứng dụng tải từ internet không, bấm **Open**. Bản này đã được ký và được Apple kiểm tra, nên không có cảnh báo nào khác.
 
 Trên Mac, ứng dụng có tên **SimpMusic** chứ không phải Nhạc Nhẽo. Nếu máy bạn đã có bản SimpMusic chính thức, bản này sẽ thay thế nó và giữ nguyên thư viện cùng cài đặt.
+
+</details>
+
+<br />
+
+### iPhone and iPad
+
+Needs iOS or iPadOS 16 or later (17 for the widgets), a Windows PC or Mac, and a cable. The app isn't on the App Store, so you sign it with your own Apple ID. These steps use [Sideloadly](https://sideloadly.io); [AltStore](https://altstore.io) works too.
+
+1. On the computer, download **[the .ipa file](https://nhacnheo.pages.dev/download/ios)** (about 35 MB) and install **[Sideloadly](https://sideloadly.io)**.
+2. Connect your iPhone or iPad with the cable, unlock it and tap **Trust**.
+3. Drag the `.ipa` into Sideloadly, enter your Apple ID and click **Start**.
+4. On the iPhone, open **Settings** → **General** → **VPN & Device Management**, tap your Apple ID and tap **Trust**.
+5. If the app asks for **Developer Mode**, turn it on in **Settings** → **Privacy & Security** → **Developer Mode**. The iPhone restarts once.
+
+With a free Apple ID the app stops opening after **7 days**. Sign it again the same way and your library stays. To update, do the same with the newer file. Don't delete the app first, or its library goes with it.
+
+<details>
+<summary><b>🇻🇳 Cách cài trên iPhone và iPad bằng tiếng Việt</b></summary>
+<br />
+
+Cần iOS hoặc iPadOS 16 trở lên (17 nếu muốn dùng widget), một máy Windows hoặc Mac và dây cáp. Ứng dụng không có trên App Store nên bạn tự ký bằng Apple ID của mình. Các bước dưới đây dùng [Sideloadly](https://sideloadly.io); dùng [AltStore](https://altstore.io) cũng được.
+
+1. Trên máy tính, tải **[file .ipa](https://nhacnheo.pages.dev/download/ios)** (khoảng 35 MB) và cài **[Sideloadly](https://sideloadly.io)**.
+2. Cắm iPhone hoặc iPad vào máy tính, mở khóa rồi bấm **Trust** (Tin cậy).
+3. Kéo file `.ipa` vào Sideloadly, nhập Apple ID của bạn rồi bấm **Start**.
+4. Trên iPhone, vào **Cài đặt** → **Cài đặt chung** → **VPN & Quản lý thiết bị**, bấm vào Apple ID của bạn rồi bấm **Tin cậy**.
+5. Nếu ứng dụng đòi **Chế độ nhà phát triển**, bật trong **Cài đặt** → **Quyền riêng tư & Bảo mật** → **Chế độ nhà phát triển**. Máy sẽ khởi động lại một lần.
+
+Với Apple ID miễn phí, sau **7 ngày** ứng dụng sẽ không mở được nữa. Bạn ký lại như trên là dùng tiếp, thư viện vẫn còn. Khi có bản mới cũng làm y như vậy với file mới. Đừng xóa ứng dụng trước, vì thư viện sẽ mất theo.
 
 </details>
 
