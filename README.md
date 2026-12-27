@@ -10,7 +10,7 @@ No ads. Music keeps playing with the screen off. Lyrics that light up word by wo
 <br />
 
 <a href="https://github.com/baotrq/simpmusic-bao-showcase/releases/latest/download/SimpMusic-arm64-v8a.apk"><img src="assets/download-android.svg" width="340" alt="Download for Android, about 30 MB" /></a>
-<a href="https://nhacnheo.pages.dev/download/windows"><img src="assets/download-windows.svg" width="340" alt="Download for Windows, about 245 MB" /></a>
+<a href="https://nhacnheo.pages.dev/download/windows-setup"><img src="assets/download-windows.svg" width="340" alt="Download for Windows, about 145 MB" /></a>
 <a href="https://nhacnheo.pages.dev/download/mac-arm"><img src="assets/download-mac-apple-silicon.svg" width="340" alt="Download for Apple Silicon Mac (M1 or later), about 230 MB" /></a>
 <a href="https://nhacnheo.pages.dev/download/mac-intel"><img src="assets/download-mac-intel.svg" width="340" alt="Download for Intel Mac, about 260 MB" /></a>
 
@@ -92,6 +92,20 @@ Muốn đổi ngôn ngữ: **Cài đặt → Giao diện → Ngôn ngữ**.
 
 ### Windows
 
+1. Download **[the installer](https://nhacnheo.pages.dev/download/windows-setup)** and double-click it.
+2. If Windows shows **Windows protected your PC**, click **More info** → **Run anyway**.
+3. Click **Next** → **Install**. The app opens by itself, and you'll find it in the Start Menu as **Nhạc Nhẽo**.
+
+It needs no admin rights. It isn't signed with a paid certificate, which is why Windows asks at step 2.
+
+Already have the version from the earlier zip? Install this one, then remove the old **SimpMusic** in **Settings** → **Apps**. Your likes, playlists and settings stay.
+
+<details>
+<summary><b>Smart App Control blocks the installer?</b></summary>
+<br />
+
+A PC with Smart App Control on may refuse the installer with no way around it. The older **2.7.0.1** comes as a zip you can install by hand instead:
+
 1. Download **[SimpMusic-Windows-installer.zip](https://nhacnheo.pages.dev/download/windows)**.
 2. Before opening it, right-click the zip → **Properties**, tick **Unblock** at the bottom, then **OK**. Skip this and Smart App Control blocks the installer. No **Unblock** box means the file isn't blocked, so just go on.
 3. Right-click the zip → **Extract All** → **Extract**.
@@ -104,9 +118,21 @@ If Windows still says Smart App Control blocked `install.bat`, install by hand f
 
 The app is signed with its own certificate rather than a paid one, so this PC has to be told to trust it once. That is what `install.bat` or step 1 does.
 
+</details>
+
 <details>
 <summary><b>🇻🇳 Cách cài trên Windows bằng tiếng Việt</b></summary>
 <br />
+
+1. Tải **[trình cài đặt](https://nhacnheo.pages.dev/download/windows-setup)** về rồi bấm đúp để mở.
+2. Nếu Windows hiện **Windows protected your PC**, bấm **More info** → **Run anyway**.
+3. Bấm **Next** → **Install**. Ứng dụng sẽ tự mở, sau này bạn tìm thấy nó trong Start Menu với tên **Nhạc Nhẽo**.
+
+Trình cài đặt không cần quyền quản trị. Nó chưa được ký bằng chứng chỉ trả phí nên Windows mới hỏi ở bước 2.
+
+Đang dùng bản cài từ file zip trước đây? Cài bản này xong thì gỡ **SimpMusic** cũ trong **Settings** → **Apps**. Nhạc đã thích, playlist và cài đặt vẫn giữ nguyên.
+
+**Smart App Control chặn trình cài đặt?** Máy bật Smart App Control có thể chặn hẳn file này. Khi đó bạn có thể cài bản cũ hơn, **2.7.0.1**, từ file zip:
 
 1. Tải **[SimpMusic-Windows-installer.zip](https://nhacnheo.pages.dev/download/windows)** về.
 2. Trước khi mở, chuột phải vào file zip → **Properties**, tích ô **Unblock** ở dưới cùng rồi bấm **OK**. Bỏ qua bước này thì Smart App Control sẽ chặn trình cài đặt. Nếu không thấy ô **Unblock** thì file không bị chặn, cứ làm tiếp.
